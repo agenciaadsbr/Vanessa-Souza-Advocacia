@@ -28,7 +28,7 @@
 .zoom img{transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}.zoom:hover img{transform:scale(1.05)}
 .btn{transition:transform .25s,box-shadow .25s}.btn:hover{transform:translateY(-2px);box-shadow:0 14px 30px -12px rgba(143,179,194,.55)}
 .fld input{font:inherit;font-size:16px;width:100%;padding:16px 18px;border:1px solid #C9C6BD;border-radius:10px;background:#FFFFFF;color:#0E1215;transition:border-color .2s,box-shadow .2s}.fld input:focus{outline:none;border-color:#2E5B6E;box-shadow:0 0 0 4px rgba(46,91,110,.15)}
-@media (max-width:760px){.navl{display:none!important}.mc{text-align:center!important;align-items:center!important;justify-content:center!important}.mc p,.mc h1,.mc h2{margin-inline:auto!important}.hide-m{display:none!important}}
+@media (max-width:760px){.navl{display:none!important}.hdr-logo{height:34px!important}.hdr-cta{font-size:13px!important;padding:10px 16px!important}.steps{width:fit-content;max-width:100%;margin-inline:auto;align-items:flex-start!important}.mc{text-align:center!important;align-items:center!important;justify-content:center!important}.mc p,.mc h1,.mc h2{margin-inline:auto!important}.hide-m{display:none!important}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 .fld-err{display:none;font-size:13px;color:#B42318}.fld.bad .fld-err{display:block}.fld.bad input{border-color:#B42318}.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}button[disabled]{opacity:.7;cursor:progress}:focus-visible{outline:2px solid #8FB3C2;outline-offset:3px}html{scroll-behavior:smooth}section[id]{scroll-margin-top:78px}</style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"LegalService","name":"Vanessa Souza Advocacia","description":"Advocacia especializada em Direito Digital e Tecnologia.","areaServed":"São Paulo","image":"/assets/img/og.jpg"}</script>
@@ -39,14 +39,14 @@
 <main><div style="font-family: Inter, system-ui, sans-serif; color: #0E1215; background: #F4F2ED; font-size: 16px; line-height: 1.6; overflow-x: hidden">
 
 <header style="position: sticky; top: 0; z-index: 20; background: rgba(14,18,21,0.86); backdrop-filter: blur(14px); border-bottom: 1px solid rgba(255,255,255,0.08)">
-<div class="wrap row" style="align-items: center; justify-content: space-between; gap: 16px; height: 78px">
-<a href="#inicio" aria-label="Vanessa Souza Advocacia, início" style="display: flex; align-items: center"><img src="/assets/img/logo-branco.svg" alt="Vanessa Souza Advocacia" width="182" height="50" style="height: 44px; width: auto; display: block"></a>
+<div class="wrap row hdr" style="align-items: center; justify-content: space-between; gap: 16px; height: 78px; flex-wrap: nowrap">
+<a href="#inicio" aria-label="Vanessa Souza Advocacia, início" style="display: flex; align-items: center"><img src="/assets/img/logo-branco.svg" alt="Vanessa Souza Advocacia" width="182" height="50" class="hdr-logo" style="height: 44px; width: auto; display: block"></a>
 <nav class="navl" aria-label="Principal" style="display: flex; gap: 32px; font-size: 14px">
 <a href="#pessoas" style="color: #D9D6CF; text-decoration: none">Para pessoas</a>
 <a href="#empresas" style="color: #D9D6CF; text-decoration: none">Para empresas</a>
 <a href="#formacao" style="color: #D9D6CF; text-decoration: none">Formação</a>
 </nav>
-<a class="btn" href="#contato" style="background: #EEEBE4; color: #0E1215; text-decoration: none; font-size: 14px; font-weight: 500; padding: 12px 22px; border-radius: 999px; min-height: 44px; display: flex; align-items: center">Fale com o escritório</a>
+<a class="btn hdr-cta" href="#contato" style="white-space: nowrap; flex-shrink: 0; background: #EEEBE4; color: #0E1215; text-decoration: none; font-size: 14px; font-weight: 500; padding: 12px 22px; border-radius: 999px; min-height: 44px; display: flex; align-items: center">Fale com o escritório</a>
 </div>
 </header>
 
@@ -216,10 +216,10 @@
 <div class="mc" style="flex: 1 1 380px; display: flex; flex-direction: column; gap: 22px">
 <p class="rv" style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: #2E5B6E">Contato</p>
 <h2 class="rv" style="margin: 0; font-family: 'Inter Tight', sans-serif; font-weight: 500; font-size: clamp(36px,4.6vw,60px); line-height: 1.02; letter-spacing: -0.035em">Comece por <span class="it" style="color: #2E5B6E">uma conversa.</span></h2>
-<div class="rv mc" style="display: flex; flex-direction: column; gap: 14px; margin-top: 6px">
-<div class="mc" style="display: flex; gap: 14px; align-items: center"><span style="flex: 0 0 36px; width: 36px; height: 36px; border-radius: 50%; border: 1px solid #2E5B6E; color: #2E5B6E; display: flex; align-items: center; justify-content: center; font-family: 'Instrument Serif', serif; font-size: 18px">1</span><span>Você deixa nome e WhatsApp</span></div>
-<div class="mc" style="display: flex; gap: 14px; align-items: center"><span style="flex: 0 0 36px; width: 36px; height: 36px; border-radius: 50%; border: 1px solid #2E5B6E; color: #2E5B6E; display: flex; align-items: center; justify-content: center; font-family: 'Instrument Serif', serif; font-size: 18px">2</span><span>A conversa segue no WhatsApp do escritório</span></div>
-<div class="mc" style="display: flex; gap: 14px; align-items: center"><span style="flex: 0 0 36px; width: 36px; height: 36px; border-radius: 50%; border: 1px solid #2E5B6E; color: #2E5B6E; display: flex; align-items: center; justify-content: center; font-family: 'Instrument Serif', serif; font-size: 18px">3</span><span>Agendamos a consulta</span></div>
+<div class="rv steps" style="display: flex; flex-direction: column; gap: 14px; margin-top: 6px">
+<div style="display: flex; gap: 14px; align-items: center; text-align: left"><span style="flex: 0 0 36px; width: 36px; height: 36px; border-radius: 50%; border: 1px solid #2E5B6E; color: #2E5B6E; display: flex; align-items: center; justify-content: center; font-family: 'Instrument Serif', serif; font-size: 18px">1</span><span>Você deixa nome e WhatsApp</span></div>
+<div style="display: flex; gap: 14px; align-items: center; text-align: left"><span style="flex: 0 0 36px; width: 36px; height: 36px; border-radius: 50%; border: 1px solid #2E5B6E; color: #2E5B6E; display: flex; align-items: center; justify-content: center; font-family: 'Instrument Serif', serif; font-size: 18px">2</span><span>A conversa segue no WhatsApp do escritório</span></div>
+<div style="display: flex; gap: 14px; align-items: center; text-align: left"><span style="flex: 0 0 36px; width: 36px; height: 36px; border-radius: 50%; border: 1px solid #2E5B6E; color: #2E5B6E; display: flex; align-items: center; justify-content: center; font-family: 'Instrument Serif', serif; font-size: 18px">3</span><span>Agendamos a consulta</span></div>
 </div>
 </div>
 <form id="lead-form" class="rv" novalidate aria-label="Contato" style="flex: 999 1 460px; min-width: 0; background: #FFFFFF; border-radius: 24px; padding: clamp(28px,4vw,48px); display: flex; flex-direction: column; gap: 20px; box-shadow: 0 30px 60px -40px rgba(14,18,21,0.35)">
