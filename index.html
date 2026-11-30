@@ -10,7 +10,7 @@
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:title" content="Vanessa Souza Advocacia | Direito Digital e Tecnologia">
-<meta property="og:description" content="Advocacia para pessoas e empresas em problemas que acontecem no ambiente digital.">
+<meta property="og:description" content="Atuação jurídica para pessoas e empresas em questões que nascem no ambiente digital.">
 <meta property="og:image" content="/assets/img/og.jpg">
 <link rel="icon" type="image/png" href="/assets/img/favicon.png">
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
@@ -18,69 +18,81 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
-<style>body{margin:0;background:#0E1215}*{box-sizing:border-box}a{color:#8FB3C2}a:hover{color:#B9D3DD}
-.wrap{max-width:1240px;margin:0 auto;padding-inline:clamp(20px,5vw,56px)}.row{display:flex;flex-wrap:wrap}.it{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400}
-@keyframes rise{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}@keyframes kb{from{transform:scale(1.12)}to{transform:scale(1)}}@keyframes mq{to{transform:translateX(-50%)}}@keyframes flt{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}@keyframes draw{to{stroke-dashoffset:0}}@keyframes pulse{0%{transform:scale(.6);opacity:.9}100%{transform:scale(2.6);opacity:0}}@keyframes dash{to{stroke-dashoffset:-400}}@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}.grow{transform-origin:left;animation:grow 1.6s .4s cubic-bezier(.4,0,.2,1) both}
-.r{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}.kb{animation:kb 14s ease-out both}.mq{display:flex;width:max-content;animation:mq 38s linear infinite}.flt{animation:flt 6s ease-in-out infinite}.draw{stroke-dasharray:400;stroke-dashoffset:400;animation:draw 2.4s .6s ease forwards}.trav{stroke-dasharray:6 10;animation:dash 9s linear infinite}
-.pulse{position:absolute;inset:0;border-radius:50%;background:#8FB3C2;animation:pulse 2.4s ease-out infinite}
-@supports (animation-timeline: view()){.rv{animation:rise linear both;animation-timeline:view();animation-range:entry 0% entry 55%}}
-.tile{transition:transform .35s cubic-bezier(.2,.7,.2,1),background .35s,border-color .35s}.tile:hover{transform:translateY(-6px);background:#FFFFFF;border-color:#2E5B6E}.tile:hover .ic{background:#2E5B6E;color:#F4F2ED}
-.zoom img{transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}.zoom:hover img{transform:scale(1.05)}
+<style>body{margin:0;background:#0E1215}*{box-sizing:border-box}a{color:#2E5B6E}a:hover{color:#1F4050}
+.wrap{max-width:1240px;margin:0 auto;padding-inline:clamp(20px,5vw,56px)}.row{display:flex;flex-wrap:wrap}.it{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400}.eb{margin:0;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase}
+@keyframes rise{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}@keyframes plx{from{transform:translate3d(0,-14%,0)}to{transform:translate3d(0,14%,0)}}@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}@keyframes pulse{0%{transform:scale(.6);opacity:.9}100%{transform:scale(2.6);opacity:0}}@keyframes cue{0%,100%{transform:translateY(0);opacity:.4}50%{transform:translateY(8px);opacity:1}}
+.r{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}.grow{transform-origin:left;animation:grow 1.6s .4s cubic-bezier(.4,0,.2,1) both}.pulse{position:absolute;inset:0;border-radius:50%;background:#8FB3C2;animation:pulse 2.4s ease-out infinite}
+.bg{position:absolute;inset:0;overflow:hidden}.plx{position:absolute;left:0;right:0;top:-16%;height:132%;width:100%;object-fit:cover;will-change:transform}
+@supports (animation-timeline: view()){.plx{animation:plx linear both;animation-timeline:view();animation-range:cover}.rv{animation:rise linear both;animation-timeline:view();animation-range:entry 0% entry 55%}}
+.nl{color:#D9D6CF;text-decoration:none;font-size:14px;padding:8px 0;border-bottom:1px solid transparent;transition:border-color .2s,color .2s}.nl:hover{color:#FFFFFF;border-color:#8FB3C2}
+.lnk{display:inline-flex;align-items:center;gap:8px;font-weight:500;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:3px;transition:gap .25s}.lnk:hover{gap:14px}
+.tile{transition:transform .35s cubic-bezier(.2,.7,.2,1),border-color .35s}.tile:hover{transform:translateY(-4px);border-color:#2E5B6E}
 .btn{transition:transform .25s,box-shadow .25s}.btn:hover{transform:translateY(-2px);box-shadow:0 14px 30px -12px rgba(143,179,194,.55)}
 .fld input{font:inherit;font-size:16px;width:100%;padding:16px 18px;border:1px solid #C9C6BD;border-radius:10px;background:#FFFFFF;color:#0E1215;transition:border-color .2s,box-shadow .2s}.fld input:focus{outline:none;border-color:#2E5B6E;box-shadow:0 0 0 4px rgba(46,91,110,.15)}
-@media (max-width:760px){.navl{display:none!important}.hdr-logo{height:34px!important}.hdr-cta{font-size:13px!important;padding:10px 16px!important}.steps{width:fit-content;max-width:100%;margin-inline:auto;align-items:flex-start!important}.mc{text-align:center!important;align-items:center!important;justify-content:center!important}.mc p,.mc h1,.mc h2{margin-inline:auto!important}.hide-m{display:none!important}}
+.mm{display:none}.mm summary{list-style:none;cursor:pointer}.mm summary::-webkit-details-marker{display:none}.mm[open] .mm-ico-o{display:none}.mm:not([open]) .mm-ico-x{display:none}
+@media (max-width:900px){.navl{display:none!important}.mm{display:block}.hdr-cta{display:none!important}}
+@media (max-width:760px){.mc{text-align:center!important;align-items:center!important;justify-content:center!important}.mc p,.mc h1,.mc h2{margin-inline:auto!important}.hide-m{display:none!important}.hdr-logo{height:34px!important}.steps{width:fit-content;max-width:100%;margin-inline:auto;align-items:flex-start!important}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
-.fld-err{display:none;font-size:13px;color:#B42318}.fld.bad .fld-err{display:block}.fld.bad input{border-color:#B42318}.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}button[disabled]{opacity:.7;cursor:progress}:focus-visible{outline:2px solid #8FB3C2;outline-offset:3px}html{scroll-behavior:smooth}section[id]{scroll-margin-top:78px}</style>
+.fld-err{display:none;font-size:13px;color:#B42318}.fld.bad .fld-err{display:block}.fld.bad input{border-color:#B42318}.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}button[disabled]{opacity:.7;cursor:progress}:focus-visible{outline:2px solid #8FB3C2;outline-offset:3px}html{scroll-behavior:smooth}section[id]{scroll-margin-top:78px}.js-plx .plx{animation:none!important}</style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"LegalService","name":"Vanessa Souza Advocacia","description":"Advocacia especializada em Direito Digital e Tecnologia.","areaServed":"São Paulo","image":"/assets/img/og.jpg"}</script>
 <script src="/assets/js/config.js"></script>
 <script src="/assets/js/tracking.js"></script>
 </head>
 <body>
-<main><div style="font-family: Inter, system-ui, sans-serif; color: #0E1215; background: #F4F2ED; font-size: 16px; line-height: 1.6; overflow-x: hidden">
+<div style="font-family: Inter, system-ui, sans-serif; color: #0E1215; background: #F4F2ED; font-size: 16px; line-height: 1.6; overflow-x: clip">
 
-<header style="position: sticky; top: 0; z-index: 20; background: rgba(14,18,21,0.86); backdrop-filter: blur(14px); border-bottom: 1px solid rgba(255,255,255,0.08)">
-<div class="wrap row hdr" style="align-items: center; justify-content: space-between; gap: 16px; height: 78px; flex-wrap: nowrap">
-<a href="#inicio" aria-label="Vanessa Souza Advocacia, início" style="display: flex; align-items: center"><img src="/assets/img/logo-branco.svg" alt="Vanessa Souza Advocacia" width="182" height="50" class="hdr-logo" style="height: 44px; width: auto; display: block"></a>
-<nav class="navl" aria-label="Principal" style="display: flex; gap: 32px; font-size: 14px">
-<a href="#pessoas" style="color: #D9D6CF; text-decoration: none">Para pessoas</a>
-<a href="#empresas" style="color: #D9D6CF; text-decoration: none">Para empresas</a>
-<a href="#formacao" style="color: #D9D6CF; text-decoration: none">Formação</a>
+<header style="position: sticky; top: 0; z-index: 20; background: rgba(14,18,21,0.88); backdrop-filter: blur(14px); border-bottom: 1px solid rgba(255,255,255,0.08)">
+<div class="wrap" style="display: flex; align-items: center; justify-content: space-between; gap: 24px; height: 78px">
+<a href="#inicio" aria-label="Vanessa Souza Advocacia, início" style="display: flex; align-items: center; flex-shrink: 0"><img class="hdr-logo" src="/assets/img/logo-branco.svg" alt="Vanessa Souza Advocacia" width="182" height="50" style="height: 42px; width: auto; display: block"></a>
+<nav class="navl" aria-label="Principal" style="display: flex; align-items: center; gap: 30px">
+<a class="nl" href="#escritorio">O escritório</a>
+<a class="nl" href="#pessoas">Pessoas</a>
+<a class="nl" href="#empresas">Empresas</a>
+<a class="nl" href="#advogada">A advogada</a>
+<a class="nl" href="#atendimento">Atendimento</a>
+<a class="nl" href="#contato">Contato</a>
 </nav>
-<a class="btn hdr-cta" href="#contato" style="white-space: nowrap; flex-shrink: 0; background: #EEEBE4; color: #0E1215; text-decoration: none; font-size: 14px; font-weight: 500; padding: 12px 22px; border-radius: 999px; min-height: 44px; display: flex; align-items: center">Fale com o escritório</a>
+<a class="btn hdr-cta" href="#contato" style="white-space: nowrap; flex-shrink: 0; border: 1px solid rgba(238,235,228,0.4); color: #EEEBE4; text-decoration: none; font-size: 14px; font-weight: 500; padding: 11px 20px; border-radius: 999px; min-height: 44px; display: flex; align-items: center">Agendar conversa</a>
+<details class="mm" style="position: static">
+<summary aria-label="Abrir menu" style="width: 44px; height: 44px; border-radius: 12px; border: 1px solid rgba(255,255,255,0.18); color: #EEEBE4; display: flex; align-items: center; justify-content: center"><svg class="mm-ico-o" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"></path></svg><svg class="mm-ico-x" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"></path></svg></summary>
+<nav aria-label="Menu" style="position: absolute; left: 0; right: 0; top: 78px; background: #0E1215; border-bottom: 1px solid rgba(255,255,255,0.08); padding: 8px 24px 24px; display: flex; flex-direction: column">
+<a href="#escritorio" style="color: #EEEBE4; text-decoration: none; font-family: 'Inter Tight', sans-serif; font-size: 22px; padding: 14px 0; border-bottom: 1px solid rgba(255,255,255,0.08)">O escritório</a>
+<a href="#pessoas" style="color: #EEEBE4; text-decoration: none; font-family: 'Inter Tight', sans-serif; font-size: 22px; padding: 14px 0; border-bottom: 1px solid rgba(255,255,255,0.08)">Para pessoas</a>
+<a href="#empresas" style="color: #EEEBE4; text-decoration: none; font-family: 'Inter Tight', sans-serif; font-size: 22px; padding: 14px 0; border-bottom: 1px solid rgba(255,255,255,0.08)">Para empresas</a>
+<a href="#advogada" style="color: #EEEBE4; text-decoration: none; font-family: 'Inter Tight', sans-serif; font-size: 22px; padding: 14px 0; border-bottom: 1px solid rgba(255,255,255,0.08)">A advogada</a>
+<a href="#atendimento" style="color: #EEEBE4; text-decoration: none; font-family: 'Inter Tight', sans-serif; font-size: 22px; padding: 14px 0; border-bottom: 1px solid rgba(255,255,255,0.08)">Atendimento</a>
+<a href="#contato" style="margin-top: 20px; background: #EEEBE4; color: #0E1215; text-decoration: none; font-weight: 500; padding: 16px 24px; border-radius: 999px; text-align: center">Agendar conversa</a>
+</nav>
+</details>
 </div>
 </header>
+<main>
 
-<section id="inicio" style="background: #0E1215; color: #EEEBE4; position: relative; overflow: hidden">
-<img class="kb" src="/assets/img/hero.webp" alt="" aria-hidden="true" width="644" height="800" fetchpriority="high" style="position: absolute; top: 0; right: 0; width: min(62%, 900px); height: 100%; object-fit: cover; object-position: 60% 40%">
-<div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(90deg, #0E1215 38%, rgba(14,18,21,0.75) 60%, rgba(14,18,21,0.25) 100%), linear-gradient(0deg, #0E1215 0%, transparent 30%)"></div>
-<div class="wrap" style="position: relative; padding-top: clamp(72px,10vw,140px); padding-bottom: clamp(64px,8vw,112px)">
-<div class="mc" style="max-width: 680px; display: flex; flex-direction: column; gap: 24px">
-<p class="r" style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: #8FB3C2">Vanessa Souza Advocacia · São Paulo</p>
-<h1 class="r" style="margin: 0; font-family: 'Inter Tight', sans-serif; font-weight: 500; font-size: clamp(44px,6.2vw,88px); line-height: 0.98; letter-spacing: -0.04em; animation-delay: .12s">Direito Digital <span class="it" style="color: #8FB3C2">e Tecnologia.</span></h1>
-<p class="r" style="margin: 0; max-width: 480px; font-size: 19px; color: #B4BAC0; animation-delay: .28s">Advocacia para pessoas e empresas em problemas que acontecem no ambiente digital.</p>
-<div class="row mc r" style="gap: 12px; animation-delay: .42s">
-<a class="btn" href="#contato" style="background: #8FB3C2; color: #0E1215; text-decoration: none; font-weight: 500; padding: 16px 26px; border-radius: 999px; min-height: 52px; display: flex; align-items: center; gap: 10px">Falar com o escritório <span aria-hidden="true">→</span></a>
-<a class="btn" href="#pessoas" style="border: 1px solid rgba(238,235,228,0.35); color: #EEEBE4; text-decoration: none; font-weight: 500; padding: 16px 26px; border-radius: 999px; min-height: 52px; display: flex; align-items: center">Ver áreas de atuação</a>
+<section id="inicio" style="position: relative; overflow: hidden; background: #0E1215; color: #EEEBE4; min-height: min(88vh, 860px); display: flex; align-items: flex-end">
+<div class="bg" aria-hidden="true"><img class="plx" src="/assets/img/hero.webp" alt="" width="644" height="800" fetchpriority="high" style="object-position: 70% 35%"></div>
+<div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(90deg, rgba(14,18,21,0.96) 0%, rgba(14,18,21,0.78) 45%, rgba(14,18,21,0.3) 100%), linear-gradient(0deg, #0E1215 0%, transparent 40%)"></div>
+<div class="wrap" style="position: relative; width: 100%; padding-top: 140px; padding-bottom: clamp(56px,8vw,96px)">
+<div class="mc" style="max-width: 720px; display: flex; flex-direction: column; gap: 24px">
+<p class="eb r" style="color: #8FB3C2">Advocacia · São Paulo</p>
+<h1 class="r" style="margin: 0; font-family: 'Inter Tight', sans-serif; font-weight: 500; font-size: clamp(46px,7vw,104px); line-height: 0.96; letter-spacing: -0.045em; animation-delay: .12s">Direito Digital <span class="it" style="color: #8FB3C2">e Tecnologia.</span></h1>
+<p class="r" style="margin: 0; max-width: 500px; font-size: 19px; color: #B4BAC0; animation-delay: .28s">Atuação jurídica para pessoas e empresas em questões que nascem no ambiente digital.</p>
 </div>
-<div class="row mc r" style="gap: 8px; margin-top: 8px; animation-delay: .56s">
-<span style="padding: 8px 14px; border: 1px solid rgba(255,255,255,0.14); border-radius: 999px; font-size: 13px; color: #C9CED2; background: rgba(14,18,21,0.5)">LL.M. Queen Mary University of London</span>
-<span style="padding: 8px 14px; border: 1px solid rgba(255,255,255,0.14); border-radius: 999px; font-size: 13px; color: #C9CED2; background: rgba(14,18,21,0.5)">Na imprensa: CNN, Reuters e BBC</span>
-</div>
-</div>
-</div>
-<div aria-hidden="true" style="position: relative; border-top: 1px solid rgba(255,255,255,0.08); padding: 22px 0; overflow: hidden">
-<div class="mq" style="gap: 48px; font-family: 'Inter Tight', sans-serif; font-size: 22px; color: #6F777E; white-space: nowrap">
-<span>Cyberstalking</span><span class="it">·</span><span>Golpes online</span><span class="it">·</span><span>Recuperação de contas</span><span class="it">·</span><span>Espionagem digital</span><span class="it">·</span><span>LGPD</span><span class="it">·</span><span>Contratos de tecnologia</span><span class="it">·</span><span>Governança de IA</span><span class="it">·</span><span>Tributação de SaaS</span><span class="it">·</span>
-<span>Cyberstalking</span><span class="it">·</span><span>Golpes online</span><span class="it">·</span><span>Recuperação de contas</span><span class="it">·</span><span>Espionagem digital</span><span class="it">·</span><span>LGPD</span><span class="it">·</span><span>Contratos de tecnologia</span><span class="it">·</span><span>Governança de IA</span><span class="it">·</span><span>Tributação de SaaS</span><span class="it">·</span>
+<div class="row r" style="margin-top: clamp(40px,6vw,72px); border-top: 1px solid rgba(255,255,255,0.14); animation-delay: .45s">
+<a href="#pessoas" class="mc" style="flex: 1 1 260px; color: #EEEBE4; text-decoration: none; padding: 22px 24px 4px 0; display: flex; flex-direction: column; gap: 4px"><span style="font-size: 12px; letter-spacing: .16em; text-transform: uppercase; color: #8A9097">01</span><span style="font-family: 'Inter Tight', sans-serif; font-size: 20px">Para pessoas <span aria-hidden="true" style="color: #8FB3C2">↓</span></span></a>
+<a href="#empresas" class="mc" style="flex: 1 1 260px; color: #EEEBE4; text-decoration: none; padding: 22px 24px 4px 0; display: flex; flex-direction: column; gap: 4px"><span style="font-size: 12px; letter-spacing: .16em; text-transform: uppercase; color: #8A9097">02</span><span style="font-family: 'Inter Tight', sans-serif; font-size: 20px">Para empresas <span aria-hidden="true" style="color: #8FB3C2">↓</span></span></a>
+<a href="#advogada" class="mc" style="flex: 1 1 260px; color: #EEEBE4; text-decoration: none; padding: 22px 24px 4px 0; display: flex; flex-direction: column; gap: 4px"><span style="font-size: 12px; letter-spacing: .16em; text-transform: uppercase; color: #8A9097">03</span><span style="font-family: 'Inter Tight', sans-serif; font-size: 20px">A advogada <span aria-hidden="true" style="color: #8FB3C2">↓</span></span></a>
 </div>
 </div>
 </section>
 
-<section id="escritorio" style="padding: clamp(64px,8vw,104px) 0">
+<section id="escritorio" style="padding: clamp(72px,9vw,120px) 0">
 <div class="wrap">
-<div class="rv mc" style="display: flex; flex-direction: column; gap: 20px; max-width: 860px; margin-bottom: 48px">
-<p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: #2E5B6E">O escritório</p>
-<h2 style="margin: 0; font-family: 'Inter Tight', sans-serif; font-weight: 500; font-size: clamp(32px,4vw,54px); line-height: 1.08; letter-spacing: -0.03em">Conflitos digitais pedem <span class="it" style="color: #2E5B6E">leitura técnica</span> antes da estratégia jurídica.</h2>
+<div class="row" style="gap: 32px clamp(32px,6vw,96px); margin-bottom: 56px">
+<p class="eb rv mc" style="flex: 1 1 220px; color: #2E5B6E">O escritório</p>
+<div class="mc" style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 22px">
+<h2 class="rv" style="margin: 0; font-family: 'Inter Tight', sans-serif; font-weight: 500; font-size: clamp(30px,3.8vw,50px); line-height: 1.1; letter-spacing: -0.03em">Conflitos digitais pedem <span class="it" style="color: #2E5B6E">leitura técnica</span> antes da estratégia jurídica.</h2>
+<p class="rv" style="margin: 0; max-width: 620px; font-size: 18px; color: #4A4F56">A Vanessa Souza Advocacia atua em questões ligadas a plataformas, contas, dispositivos, dados pessoais e negócios de tecnologia.</p>
+</div>
 </div>
 <div style="position: relative">
 <div class="hide-m grow" aria-hidden="true" style="position: absolute; left: 38px; top: 37px; width: calc(66.667% + 26.67px); height: 1.5px; background: #2E5B6E"></div>
@@ -105,84 +117,52 @@
 </div>
 </section>
 
-<section id="pessoas" style="padding: clamp(64px,8vw,104px) 0; background: #EAE7E0">
+<section id="pessoas" style="padding: clamp(72px,9vw,120px) 0; background: #EAE7E0">
 <div class="wrap">
-<div class="row mc rv" style="gap: 20px 64px; align-items: flex-end; justify-content: space-between; margin-bottom: 48px">
-<div style="flex: 1 1 480px">
-<p style="margin: 0 0 14px; font-size: 13px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: #2E5B6E">Para pessoas</p>
-<h2 style="margin: 0; font-family: 'Inter Tight', sans-serif; font-weight: 500; font-size: clamp(36px,4.6vw,64px); line-height: 1.02; letter-spacing: -0.035em">Qual é a <span class="it" style="color: #2E5B6E">sua situação?</span></h2>
+<div class="row mc" style="gap: 20px 64px; align-items: flex-end; justify-content: space-between; margin-bottom: 44px">
+<div class="mc rv" style="flex: 1 1 480px; display: flex; flex-direction: column; gap: 14px">
+<p class="eb" style="color: #2E5B6E">Áreas de atuação · Pessoas</p>
+<h2 style="margin: 0; font-family: 'Inter Tight', sans-serif; font-weight: 500; font-size: clamp(34px,4.4vw,60px); line-height: 1.02; letter-spacing: -0.035em">Quando o problema <span class="it" style="color: #2E5B6E">é com você.</span></h2>
 </div>
-<p style="margin: 0; flex: 1 1 320px; max-width: 400px; font-size: 17px; color: #4A4F56">Cada caso tem natureza jurídica e caminhos próprios.</p>
+<p class="rv" style="margin: 0; flex: 1 1 320px; max-width: 400px; font-size: 17px; color: #4A4F56">Cada situação tem natureza jurídica e caminhos próprios.</p>
 </div>
-<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 16px">
-<a href="#contato" class="tile rv mc" style="text-decoration: none; color: #0E1215; background: #F4F2ED; border: 1px solid #D6D3CA; border-radius: 18px; padding: 28px; display: flex; flex-direction: column; gap: 14px; min-height: 200px">
-<span class="ic" style="width: 52px; height: 52px; border-radius: 14px; background: #0E1215; color: #8FB3C2; display: flex; align-items: center; justify-content: center; transition: background .35s"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"></path><circle cx="12" cy="12" r="3"></circle></svg></span>
-<span style="font-family: 'Inter Tight', sans-serif; font-weight: 500; font-size: 20px; line-height: 1.25">Cyberstalking e perseguição virtual</span>
-<span style="font-size: 15px; color: #4A4F56">Monitoramento, ameaças e contato insistente pela internet.</span>
-</a>
-<a href="#contato" class="tile rv mc" style="text-decoration: none; color: #0E1215; background: #F4F2ED; border: 1px solid #D6D3CA; border-radius: 18px; padding: 28px; display: flex; flex-direction: column; gap: 14px; min-height: 200px">
-<span class="ic" style="width: 52px; height: 52px; border-radius: 14px; background: #0E1215; color: #8FB3C2; display: flex; align-items: center; justify-content: center; transition: background .35s"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"></rect><path d="M2 10h20M12 14v.01M12 12.5v-.5"></path></svg></span>
-<span style="font-family: 'Inter Tight', sans-serif; font-weight: 500; font-size: 20px; line-height: 1.25">Golpes online e estelionato digital</span>
-<span style="font-size: 15px; color: #4A4F56">Pix sob engano, falsas centrais e WhatsApp clonado.</span>
-</a>
-<a href="#contato" class="tile rv mc" style="text-decoration: none; color: #0E1215; background: #F4F2ED; border: 1px solid #D6D3CA; border-radius: 18px; padding: 28px; display: flex; flex-direction: column; gap: 14px; min-height: 200px">
-<span class="ic" style="width: 52px; height: 52px; border-radius: 14px; background: #0E1215; color: #8FB3C2; display: flex; align-items: center; justify-content: center; transition: background .35s"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="4"></circle><path d="M2 21c0-3.9 3.1-7 7-7 1.4 0 2.7.4 3.8 1.1"></path><rect x="15" y="15" width="7" height="6" rx="1"></rect><path d="M16.5 15v-1.5a2 2 0 014 0V15"></path></svg></span>
-<span style="font-family: 'Inter Tight', sans-serif; font-weight: 500; font-size: 20px; line-height: 1.25">Invasão e recuperação de contas</span>
-<span style="font-size: 15px; color: #4A4F56">Perfis invadidos, bloqueados ou suspensos.</span>
-</a>
-<a href="#contato" class="tile rv mc" style="text-decoration: none; color: #0E1215; background: #F4F2ED; border: 1px solid #D6D3CA; border-radius: 18px; padding: 28px; display: flex; flex-direction: column; gap: 14px; min-height: 200px">
-<span class="ic" style="width: 52px; height: 52px; border-radius: 14px; background: #0E1215; color: #8FB3C2; display: flex; align-items: center; justify-content: center; transition: background .35s"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><circle cx="12" cy="12" r="5"></circle><path d="M12 12l6-6"></path><circle cx="12" cy="12" r="1"></circle></svg></span>
-<span style="font-family: 'Inter Tight', sans-serif; font-weight: 500; font-size: 20px; line-height: 1.25">Espionagem digital</span>
-<span style="font-size: 15px; color: #4A4F56">Aplicativos espiões e rastreamento sem autorização.</span>
-</a>
-<a href="#contato" class="tile rv mc" style="text-decoration: none; color: #0E1215; background: #F4F2ED; border: 1px solid #D6D3CA; border-radius: 18px; padding: 28px; display: flex; flex-direction: column; gap: 14px; min-height: 200px">
-<span class="ic" style="width: 52px; height: 52px; border-radius: 14px; background: #0E1215; color: #8FB3C2; display: flex; align-items: center; justify-content: center; transition: background .35s"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"></rect><path d="M11 18h2"></path><rect x="9.5" y="9" width="5" height="4" rx=".8"></rect><path d="M10.5 9V7.8a1.5 1.5 0 013 0"></path></svg></span>
-<span style="font-family: 'Inter Tight', sans-serif; font-weight: 500; font-size: 20px; line-height: 1.25">Invasão de dispositivos</span>
-<span style="font-size: 15px; color: #4A4F56">Celular ou computador acessado por terceiros.</span>
-</a>
-<a href="#contato" class="tile rv mc" style="text-decoration: none; color: #0E1215; background: #F4F2ED; border: 1px solid #D6D3CA; border-radius: 18px; padding: 28px; display: flex; flex-direction: column; gap: 14px; min-height: 200px">
-<span class="ic" style="width: 52px; height: 52px; border-radius: 14px; background: #0E1215; color: #8FB3C2; display: flex; align-items: center; justify-content: center; transition: background .35s"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="9" r="3.5"></circle><path d="M2 20c0-3.3 2.7-6 6-6s6 2.7 6 6"></path><circle cx="17" cy="8" r="3" stroke-dasharray="2 2"></circle><path d="M16 14.2c3.1.4 5.5 3 5.5 6" stroke-dasharray="2 2"></path></svg></span>
-<span style="font-family: 'Inter Tight', sans-serif; font-weight: 500; font-size: 20px; line-height: 1.25">Exposição indevida e perfis falsos</span>
-<span style="font-size: 15px; color: #4A4F56">Conteúdos, dados ou imagens divulgados sem consentimento.</span>
-</a>
-<a href="#contato" class="tile rv mc" style="text-decoration: none; color: #0E1215; background: #F4F2ED; border: 1px solid #D6D3CA; border-radius: 18px; padding: 28px; display: flex; flex-direction: column; gap: 14px; min-height: 200px">
-<span class="ic" style="width: 52px; height: 52px; border-radius: 14px; background: #0E1215; color: #8FB3C2; display: flex; align-items: center; justify-content: center; transition: background .35s"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="2"></rect><rect x="14" y="3" width="7" height="7" rx="2"></rect><rect x="3" y="14" width="7" height="7" rx="2"></rect><path d="M17.5 14v7M14 17.5h7"></path></svg></span>
-<span style="font-family: 'Inter Tight', sans-serif; font-weight: 500; font-size: 20px; line-height: 1.25">Plataformas digitais</span>
-<span style="font-size: 15px; color: #4A4F56">Remoções, suspensões e conflitos com redes e aplicativos.</span>
-</a>
-<a href="#contato" class="btn rv mc" style="text-decoration: none; color: #EEEBE4; background: #0E1215; border-radius: 18px; padding: 28px; display: flex; flex-direction: column; justify-content: space-between; gap: 14px; min-height: 200px">
-<span class="it" style="font-size: 30px; line-height: 1.15; color: #8FB3C2">Não encontrou a sua?</span>
-<span style="font-family: 'Inter Tight', sans-serif; font-weight: 500; font-size: 18px; display: flex; align-items: center; gap: 10px">Converse com o escritório <span aria-hidden="true">→</span></span>
-</a>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 1px; background: #D6D3CA; border: 1px solid #D6D3CA; border-radius: 18px; overflow: hidden">
+<article class="rv mc" style="background: #F4F2ED; padding: 28px; display: flex; flex-direction: column; gap: 12px"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#2E5B6E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"></path><circle cx="12" cy="12" r="3"></circle></svg><h3 style="margin: 0; font-family: 'Inter Tight', sans-serif; font-weight: 500; font-size: 19px; line-height: 1.25">Cyberstalking e perseguição virtual</h3><p style="margin: 0; font-size: 15px; color: #4A4F56">Monitoramento, ameaças e contato insistente pela internet.</p></article>
+<article class="rv mc" style="background: #F4F2ED; padding: 28px; display: flex; flex-direction: column; gap: 12px"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#2E5B6E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"></rect><path d="M2 10h20M12 14v.01"></path></svg><h3 style="margin: 0; font-family: 'Inter Tight', sans-serif; font-weight: 500; font-size: 19px; line-height: 1.25">Golpes online e estelionato digital</h3><p style="margin: 0; font-size: 15px; color: #4A4F56">Pix sob engano, falsas centrais e WhatsApp clonado.</p></article>
+<article class="rv mc" style="background: #F4F2ED; padding: 28px; display: flex; flex-direction: column; gap: 12px"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#2E5B6E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="4"></circle><path d="M2 21c0-3.9 3.1-7 7-7 1.4 0 2.7.4 3.8 1.1"></path><rect x="15" y="15" width="7" height="6" rx="1"></rect><path d="M16.5 15v-1.5a2 2 0 014 0V15"></path></svg><h3 style="margin: 0; font-family: 'Inter Tight', sans-serif; font-weight: 500; font-size: 19px; line-height: 1.25">Invasão e recuperação de contas</h3><p style="margin: 0; font-size: 15px; color: #4A4F56">Perfis invadidos, bloqueados ou suspensos.</p></article>
+<article class="rv mc" style="background: #F4F2ED; padding: 28px; display: flex; flex-direction: column; gap: 12px"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#2E5B6E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><circle cx="12" cy="12" r="5"></circle><path d="M12 12l6-6"></path></svg><h3 style="margin: 0; font-family: 'Inter Tight', sans-serif; font-weight: 500; font-size: 19px; line-height: 1.25">Espionagem digital</h3><p style="margin: 0; font-size: 15px; color: #4A4F56">Aplicativos espiões e rastreamento sem autorização.</p></article>
+<article class="rv mc" style="background: #F4F2ED; padding: 28px; display: flex; flex-direction: column; gap: 12px"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#2E5B6E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"></rect><path d="M11 18h2"></path><rect x="9.5" y="9" width="5" height="4" rx=".8"></rect><path d="M10.5 9V7.8a1.5 1.5 0 013 0"></path></svg><h3 style="margin: 0; font-family: 'Inter Tight', sans-serif; font-weight: 500; font-size: 19px; line-height: 1.25">Invasão de dispositivos</h3><p style="margin: 0; font-size: 15px; color: #4A4F56">Celular ou computador acessado por terceiros.</p></article>
+<article class="rv mc" style="background: #F4F2ED; padding: 28px; display: flex; flex-direction: column; gap: 12px"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#2E5B6E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="9" r="3.5"></circle><path d="M2 20c0-3.3 2.7-6 6-6s6 2.7 6 6"></path><circle cx="17" cy="8" r="3" stroke-dasharray="2 2"></circle><path d="M16 14.2c3.1.4 5.5 3 5.5 6" stroke-dasharray="2 2"></path></svg><h3 style="margin: 0; font-family: 'Inter Tight', sans-serif; font-weight: 500; font-size: 19px; line-height: 1.25">Exposição indevida e perfis falsos</h3><p style="margin: 0; font-size: 15px; color: #4A4F56">Conteúdos, dados ou imagens divulgados sem consentimento.</p></article>
+<article class="rv mc" style="background: #F4F2ED; padding: 28px; display: flex; flex-direction: column; gap: 12px"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#2E5B6E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="2"></rect><rect x="14" y="3" width="7" height="7" rx="2"></rect><rect x="3" y="14" width="7" height="7" rx="2"></rect><path d="M17.5 14v7M14 17.5h7"></path></svg><h3 style="margin: 0; font-family: 'Inter Tight', sans-serif; font-weight: 500; font-size: 19px; line-height: 1.25">Plataformas digitais</h3><p style="margin: 0; font-size: 15px; color: #4A4F56">Remoções, suspensões e conflitos com redes e aplicativos.</p></article>
+<div class="rv mc" style="background: #0E1215; color: #EEEBE4; padding: 28px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px"><span class="it" style="font-size: 28px; line-height: 1.15; color: #8FB3C2">Representa uma empresa?</span><a class="lnk" href="#empresas" style="color: #EEEBE4; align-self: flex-start">Ver atuação para empresas <span aria-hidden="true">→</span></a></div>
 </div>
 </div>
 </section>
 
 <section id="empresas" style="position: relative; overflow: hidden; background: #0E1215; color: #EEEBE4">
-<img src="/assets/img/empresas.webp" alt="" aria-hidden="true" width="1024" height="683" loading="lazy" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0.32">
+<div class="bg" aria-hidden="true"><img class="plx" src="/assets/img/empresas.webp" alt="" width="1024" height="683" loading="lazy" style="opacity: 0.38"></div>
 <div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(90deg, rgba(14,18,21,0.95) 30%, rgba(14,18,21,0.7) 100%)"></div>
-<div class="wrap row" style="position: relative; gap: 40px clamp(32px,5vw,72px); align-items: center; padding-top: clamp(64px,8vw,112px); padding-bottom: clamp(64px,8vw,112px)">
+<div class="wrap row" style="position: relative; gap: 40px clamp(32px,5vw,72px); align-items: center; padding-top: clamp(80px,10vw,136px); padding-bottom: clamp(80px,10vw,136px)">
 <div class="mc" style="flex: 1 1 380px; display: flex; flex-direction: column; gap: 22px">
-<p class="rv" style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: #8FB3C2">Para empresas</p>
+<p class="eb rv" style="color: #8FB3C2">Áreas de atuação · Empresas</p>
 <h2 class="rv" style="margin: 0; font-family: 'Inter Tight', sans-serif; font-weight: 500; font-size: clamp(34px,4vw,54px); line-height: 1.04; letter-spacing: -0.035em">Estrutura jurídica para negócios que <span class="it" style="color: #8FB3C2">operam com tecnologia.</span></h2>
 <p class="rv" style="margin: 0; color: #B4BAC0; font-size: 17px; max-width: 440px">Startups, SaaS, marketplaces, e-commerces, agências e fintechs.</p>
-<div class="row mc rv"><a class="btn" href="#contato" style="background: #EEEBE4; color: #0E1215; text-decoration: none; font-weight: 500; padding: 16px 26px; border-radius: 999px; min-height: 52px; display: flex; align-items: center; gap: 10px">Falar sobre a minha empresa <span aria-hidden="true">→</span></a></div>
 </div>
 <div style="flex: 999 1 520px; min-width: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px">
-<div class="rv mc" style="background: rgba(255,255,255,0.05); backdrop-filter: blur(12px); border: 1px solid rgba(255,255,255,0.1); border-radius: 18px; padding: 24px; display: flex; flex-direction: column; gap: 10px"><span style="font-family: 'Instrument Serif', serif; font-size: 22px; color: #8FB3C2">01</span><span style="font-family: 'Inter Tight', sans-serif; font-weight: 500; font-size: 20px">Dados e privacidade</span><span style="font-size: 14px; color: #B4BAC0">LGPD, termos de uso e políticas de privacidade</span></div>
-<div class="rv mc" style="background: rgba(255,255,255,0.05); backdrop-filter: blur(12px); border: 1px solid rgba(255,255,255,0.1); border-radius: 18px; padding: 24px; display: flex; flex-direction: column; gap: 10px"><span style="font-family: 'Instrument Serif', serif; font-size: 22px; color: #8FB3C2">02</span><span style="font-family: 'Inter Tight', sans-serif; font-weight: 500; font-size: 20px">Contratos e IA</span><span style="font-size: 14px; color: #B4BAC0">Contratos de tecnologia e governança de inteligência artificial</span></div>
-<div class="rv mc" style="background: rgba(255,255,255,0.05); backdrop-filter: blur(12px); border: 1px solid rgba(255,255,255,0.1); border-radius: 18px; padding: 24px; display: flex; flex-direction: column; gap: 10px"><span style="font-family: 'Instrument Serif', serif; font-size: 22px; color: #8FB3C2">03</span><span style="font-family: 'Inter Tight', sans-serif; font-weight: 500; font-size: 20px">Tributação</span><span style="font-size: 14px; color: #B4BAC0">Software, SaaS, marketplaces e remessas ao exterior</span></div>
-<div class="rv mc" style="background: rgba(255,255,255,0.05); backdrop-filter: blur(12px); border: 1px solid rgba(255,255,255,0.1); border-radius: 18px; padding: 24px; display: flex; flex-direction: column; gap: 10px"><span style="font-family: 'Instrument Serif', serif; font-size: 22px; color: #8FB3C2">04</span><span style="font-family: 'Inter Tight', sans-serif; font-weight: 500; font-size: 20px">Compliance e regulação</span><span style="font-size: 14px; color: #B4BAC0">Prevenção à lavagem, fintechs e ativos virtuais</span></div>
+<div class="rv mc" style="background: rgba(255,255,255,0.05); backdrop-filter: blur(12px); border: 1px solid rgba(255,255,255,0.1); border-radius: 18px; padding: 24px; display: flex; flex-direction: column; gap: 10px"><span style="font-family: 'Instrument Serif', serif; font-size: 22px; color: #8FB3C2">01</span><h3 style="margin: 0; font-family: 'Inter Tight', sans-serif; font-weight: 500; font-size: 20px">Dados e privacidade</h3><p style="margin: 0; font-size: 14px; color: #B4BAC0">LGPD, termos de uso e políticas de privacidade</p></div>
+<div class="rv mc" style="background: rgba(255,255,255,0.05); backdrop-filter: blur(12px); border: 1px solid rgba(255,255,255,0.1); border-radius: 18px; padding: 24px; display: flex; flex-direction: column; gap: 10px"><span style="font-family: 'Instrument Serif', serif; font-size: 22px; color: #8FB3C2">02</span><h3 style="margin: 0; font-family: 'Inter Tight', sans-serif; font-weight: 500; font-size: 20px">Contratos e IA</h3><p style="margin: 0; font-size: 14px; color: #B4BAC0">Contratos de tecnologia e governança de inteligência artificial</p></div>
+<div class="rv mc" style="background: rgba(255,255,255,0.05); backdrop-filter: blur(12px); border: 1px solid rgba(255,255,255,0.1); border-radius: 18px; padding: 24px; display: flex; flex-direction: column; gap: 10px"><span style="font-family: 'Instrument Serif', serif; font-size: 22px; color: #8FB3C2">03</span><h3 style="margin: 0; font-family: 'Inter Tight', sans-serif; font-weight: 500; font-size: 20px">Tributação</h3><p style="margin: 0; font-size: 14px; color: #B4BAC0">Software, SaaS, marketplaces e remessas ao exterior</p></div>
+<div class="rv mc" style="background: rgba(255,255,255,0.05); backdrop-filter: blur(12px); border: 1px solid rgba(255,255,255,0.1); border-radius: 18px; padding: 24px; display: flex; flex-direction: column; gap: 10px"><span style="font-family: 'Instrument Serif', serif; font-size: 22px; color: #8FB3C2">04</span><h3 style="margin: 0; font-family: 'Inter Tight', sans-serif; font-weight: 500; font-size: 20px">Compliance e regulação</h3><p style="margin: 0; font-size: 14px; color: #B4BAC0">Prevenção à lavagem, fintechs e ativos virtuais</p></div>
 </div>
 </div>
 </section>
 
-<section id="formacao" style="position: relative; overflow: hidden; background: #F4F2ED">
-<img src="/assets/img/formacao.webp" alt="" aria-hidden="true" width="644" height="800" loading="lazy" class="hide-m" style="position: absolute; top: 0; right: 0; width: 46%; height: 100%; object-fit: cover">
-<div aria-hidden="true" class="hide-m" style="position: absolute; inset: 0; background: linear-gradient(90deg, #F4F2ED 50%, rgba(244,242,237,0.55) 70%, rgba(244,242,237,0) 100%)"></div>
-<div class="wrap" style="position: relative; padding-top: clamp(64px,8vw,112px); padding-bottom: clamp(64px,8vw,112px)">
+<section id="advogada" style="position: relative; overflow: hidden; background: #F4F2ED">
+<div class="bg hide-m" aria-hidden="true" style="left: 54%"><img class="plx" src="/assets/img/formacao.webp" alt="" width="644" height="800" loading="lazy"></div>
+<div aria-hidden="true" class="hide-m" style="position: absolute; inset: 0; background: linear-gradient(90deg, #F4F2ED 50%, rgba(244,242,237,0.55) 66%, rgba(244,242,237,0) 100%)"></div>
+<div class="wrap" style="position: relative; padding-top: clamp(72px,9vw,120px); padding-bottom: clamp(72px,9vw,120px)">
 <div class="mc" style="max-width: 640px; display: flex; flex-direction: column; gap: 22px">
-<p class="rv" style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: #2E5B6E">Formação e atuação</p>
+<p class="eb rv" style="color: #2E5B6E">A advogada</p>
 <h2 class="rv" style="margin: 0; font-family: 'Inter Tight', sans-serif; font-weight: 500; font-size: clamp(34px,4vw,54px); line-height: 1.04; letter-spacing: -0.035em">Dra. Vanessa Souza. <span class="it" style="color: #2E5B6E">Formação internacional.</span></h2>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px">
 <div class="rv mc" style="background: #FFFFFF; border-radius: 16px; padding: 22px; display: flex; flex-direction: column; gap: 6px; box-shadow: 0 20px 40px -32px rgba(14,18,21,0.4)"><span style="font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: #2E5B6E">LL.M. · Londres</span><span style="font-family: 'Inter Tight', sans-serif; font-weight: 500; font-size: 18px; line-height: 1.3">Queen Mary University of London</span><span style="font-size: 14px; color: #4A4F56">Tecnologia e mídia, crimes financeiros, recuperação de ativos</span></div>
@@ -197,24 +177,23 @@
 </div>
 </section>
 
-<section id="alcance" style="position: relative; color: #EEEBE4; overflow: hidden; background: #0E1215">
-<img src="/assets/img/sp.webp" alt="Avenida Paulista, em São Paulo, ao anoitecer" width="1024" height="579" loading="lazy" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0.55">
-<div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(14,18,21,0.2) 0%, rgba(14,18,21,0.85) 100%)"></div>
-<div class="wrap mc" style="position: relative; padding-top: clamp(96px,11vw,160px); padding-bottom: clamp(48px,6vw,80px); display: flex; flex-direction: column; gap: 22px">
-<p class="rv" style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: #8FB3C2">Atendimento</p>
+<section id="atendimento" style="position: relative; color: #EEEBE4; overflow: hidden; background: #0E1215">
+<div class="bg" aria-hidden="true"><img class="plx" src="/assets/img/sp.webp" alt="" width="1024" height="579" loading="lazy" style="opacity: 0.6"></div>
+<div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(14,18,21,0.15) 0%, rgba(14,18,21,0.88) 100%)"></div>
+<div class="wrap mc" style="position: relative; padding-top: clamp(140px,16vw,240px); padding-bottom: clamp(56px,7vw,88px); display: flex; flex-direction: column; gap: 22px">
+<p class="eb rv" style="color: #8FB3C2">Atendimento</p>
 <h2 class="rv" style="margin: 0; max-width: 760px; font-family: 'Inter Tight', sans-serif; font-weight: 500; font-size: clamp(36px,4.6vw,64px); line-height: 1.02; letter-spacing: -0.035em">Base em São Paulo. <span class="it">Olhar internacional.</span></h2>
 <div class="row mc rv" style="gap: 12px">
 <span style="display: flex; align-items: center; gap: 12px; padding: 12px 18px; background: rgba(14,18,21,0.6); backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.15); border-radius: 999px"><span style="position: relative; width: 10px; height: 10px"><span class="pulse"></span><span style="position: absolute; inset: 0; border-radius: 50%; background: #8FB3C2"></span></span>Grande São Paulo</span>
 <span style="display: flex; align-items: center; gap: 12px; padding: 12px 18px; background: rgba(14,18,21,0.6); backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.15); border-radius: 999px"><span style="position: relative; width: 10px; height: 10px"><span class="pulse" style="animation-delay: 1.2s"></span><span style="position: absolute; inset: 0; border-radius: 50%; background: #8FB3C2"></span></span>Interior paulista</span>
 </div>
-<div class="row mc rv"><a class="btn" href="#contato" style="background: #8FB3C2; color: #0E1215; text-decoration: none; font-weight: 500; padding: 16px 26px; border-radius: 999px; min-height: 52px; display: flex; align-items: center; gap: 10px">Agendar uma conversa <span aria-hidden="true">→</span></a></div>
 </div>
 </section>
 
-<section id="contato" style="padding: clamp(64px,8vw,104px) 0; background: #EAE7E0">
+<section id="contato" style="padding: clamp(72px,9vw,120px) 0; background: #EAE7E0">
 <div class="wrap row" style="gap: 48px clamp(32px,6vw,88px); align-items: center">
 <div class="mc" style="flex: 1 1 380px; display: flex; flex-direction: column; gap: 22px">
-<p class="rv" style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: #2E5B6E">Contato</p>
+<p class="eb rv" style="color: #2E5B6E">Contato</p>
 <h2 class="rv" style="margin: 0; font-family: 'Inter Tight', sans-serif; font-weight: 500; font-size: clamp(36px,4.6vw,60px); line-height: 1.02; letter-spacing: -0.035em">Comece por <span class="it" style="color: #2E5B6E">uma conversa.</span></h2>
 <div class="rv steps" style="display: flex; flex-direction: column; gap: 14px; margin-top: 6px">
 <div style="display: flex; gap: 14px; align-items: center; text-align: left"><span style="flex: 0 0 36px; width: 36px; height: 36px; border-radius: 50%; border: 1px solid #2E5B6E; color: #2E5B6E; display: flex; align-items: center; justify-content: center; font-family: 'Instrument Serif', serif; font-size: 18px">1</span><span>Você deixa nome e WhatsApp</span></div>
@@ -233,25 +212,38 @@
 </div>
 </section>
 
-<footer style="background: #0E1215; color: #A9AFB5; padding: 64px 0 36px; font-size: 14px">
+</main>
+<footer style="background: #0E1215; color: #A9AFB5; padding: 72px 0 36px; font-size: 14px">
 <div class="wrap">
-<div class="row mc" style="gap: 32px 64px; justify-content: space-between; align-items: center; padding-bottom: 36px; border-bottom: 1px solid rgba(255,255,255,0.08)">
-<img src="/assets/img/logo-branco.svg" alt="Vanessa Souza Advocacia" width="218" height="60" loading="lazy" style="height: 52px; width: auto">
-<nav aria-label="Rodapé" class="row mc" style="gap: 12px 28px">
-<a href="#pessoas" style="color: #EEEBE4; text-decoration: none">Para pessoas</a>
-<a href="#empresas" style="color: #EEEBE4; text-decoration: none">Para empresas</a>
-<a href="#formacao" style="color: #EEEBE4; text-decoration: none">Formação</a>
-<a href="#contato" style="color: #EEEBE4; text-decoration: none">Contato</a>
+<div class="row" style="gap: 40px 64px; justify-content: space-between; padding-bottom: 44px; border-bottom: 1px solid rgba(255,255,255,0.08)">
+<div class="mc" style="flex: 1 1 260px; display: flex; flex-direction: column; gap: 16px">
+<img src="/assets/img/logo-branco.svg" alt="Vanessa Souza Advocacia" width="218" height="60" loading="lazy" style="height: 50px; width: auto; align-self: flex-start">
+<p style="margin: 0; max-width: 300px; color: #8A9097">Advocacia em Direito Digital e Tecnologia. São Paulo.</p>
+</div>
+<nav aria-label="Escritório" class="mc" style="flex: 0 1 180px; display: flex; flex-direction: column; gap: 10px">
+<span style="font-size: 12px; letter-spacing: .16em; text-transform: uppercase; color: #EEEBE4">Escritório</span>
+<a href="#escritorio" style="color: #A9AFB5; text-decoration: none">O escritório</a>
+<a href="#advogada" style="color: #A9AFB5; text-decoration: none">A advogada</a>
+<a href="#atendimento" style="color: #A9AFB5; text-decoration: none">Atendimento</a>
+</nav>
+<nav aria-label="Áreas de atuação" class="mc" style="flex: 0 1 180px; display: flex; flex-direction: column; gap: 10px">
+<span style="font-size: 12px; letter-spacing: .16em; text-transform: uppercase; color: #EEEBE4">Áreas de atuação</span>
+<a href="#pessoas" style="color: #A9AFB5; text-decoration: none">Para pessoas</a>
+<a href="#empresas" style="color: #A9AFB5; text-decoration: none">Para empresas</a>
+</nav>
+<nav aria-label="Contato" class="mc" style="flex: 0 1 180px; display: flex; flex-direction: column; gap: 10px">
+<span style="font-size: 12px; letter-spacing: .16em; text-transform: uppercase; color: #EEEBE4">Contato</span>
+<a href="#contato" style="color: #A9AFB5; text-decoration: none">Agendar conversa</a>
 </nav>
 </div>
 <div class="row mc" style="gap: 10px 32px; justify-content: space-between; padding-top: 24px; font-size: 13px; color: #8A9097">
-<span>Vanessa de A. Souza Sociedade Individual de Advocacia · Dra. Vanessa de Araujo Souza · OAB/SP 214.753</span>
+<span>© 2026 Vanessa de A. Souza Sociedade Individual de Advocacia · Dra. Vanessa de Araujo Souza · OAB/SP 214.753</span>
 <span>Conteúdo informativo, conforme o Provimento 205/2021 do CFOAB.</span>
 </div>
 </div>
 </footer>
 
-</div></main>
+</div>
 <script src="/assets/js/main.js" defer></script>
 </body>
 </html>

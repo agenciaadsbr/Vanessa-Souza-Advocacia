@@ -1,5 +1,33 @@
-/* Home: registro de visita e formulário (nome + WhatsApp) */
+/* Home: menu mobile, parallax, registro de visita e formulário (nome + WhatsApp) */
 (function () {
+  // Menu mobile: fecha ao escolher uma seção
+  var mm = document.querySelector('details.mm');
+  if (mm) mm.querySelectorAll('nav a').forEach(function (a) {
+    a.addEventListener('click', function () { mm.removeAttribute('open'); });
+  });
+
+  // Parallax: CSS (scroll-driven) quando o navegador suporta; senão, JS leve
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var cssPlx = window.CSS && CSS.supports && CSS.supports('animation-timeline: view()');
+  if (!reduce && !cssPlx) {
+    document.documentElement.classList.add('js-plx');
+    var imgs = [].slice.call(document.querySelectorAll('.plx'));
+    var ticking = false;
+    var update = function () {
+      var vh = window.innerHeight;
+      imgs.forEach(function (img) {
+        var box = img.parentNode.getBoundingClientRect();
+        if (box.bottom < 0 || box.top > vh) return;
+        var p = (vh - box.top) / (vh + box.height); // 0 → 1 enquanto a seção cruza a tela
+        img.style.transform = 'translate3d(0,' + ((p - 0.5) * 28).toFixed(2) + '%,0)';
+      });
+      ticking = false;
+    };
+    window.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
+    window.addEventListener('resize', update);
+    update();
+  }
+
   if (window.LP) window.LP.trackVisit();
 
   var form = document.getElementById('lead-form');
