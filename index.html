@@ -14,7 +14,7 @@
 <meta property="og:image" content="/assets/img/og.jpg">
 <link rel="icon" type="image/png" href="/assets/img/favicon.png">
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
-<link rel="preload" as="image" href="/assets/img/hero.webp" fetchpriority="high">
+<link rel="preload" as="image" href="/assets/img/hero.webp" imagesrcset="/assets/img/hero-m.webp 1200w, /assets/img/hero.webp 2400w" imagesizes="100vw" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
@@ -72,7 +72,7 @@
 <main>
 
 <section id="inicio" style="position: relative; overflow: hidden; background: #0E1215; color: #EEEBE4; min-height: min(88vh, 860px); display: flex; align-items: flex-end">
-<div class="bg" aria-hidden="true"><img class="plx" src="/assets/img/hero.webp" alt="" width="644" height="800" fetchpriority="high" style="object-position: 70% 35%"></div>
+<div class="bg" aria-hidden="true"><img class="plx" src="/assets/img/hero.webp" srcset="/assets/img/hero-m.webp 1200w, /assets/img/hero.webp 2400w" sizes="100vw" alt="" width="2400" height="1602" fetchpriority="high" style="object-position: 62% 50%"></div>
 <div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(90deg, rgba(14,18,21,0.96) 0%, rgba(14,18,21,0.78) 45%, rgba(14,18,21,0.3) 100%), linear-gradient(0deg, #0E1215 0%, transparent 40%)"></div>
 <div class="wrap" style="position: relative; width: 100%; padding-top: 140px; padding-bottom: clamp(56px,8vw,96px)">
 <div class="mc" style="max-width: 720px; display: flex; flex-direction: column; gap: 24px">
@@ -141,7 +141,7 @@
 </section>
 
 <section id="empresas" style="position: relative; overflow: hidden; background: #0E1215; color: #EEEBE4">
-<div class="bg" aria-hidden="true"><img class="plx" src="/assets/img/empresas.webp" alt="" width="1024" height="683" loading="lazy" style="opacity: 0.38"></div>
+<div class="bg" aria-hidden="true"><img class="plx" src="/assets/img/empresas.webp" srcset="/assets/img/empresas-m.webp 1200w, /assets/img/empresas.webp 2400w" sizes="100vw" alt="" width="2400" height="1599" loading="lazy" style="opacity: 0.5"></div>
 <div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(90deg, rgba(14,18,21,0.95) 30%, rgba(14,18,21,0.7) 100%)"></div>
 <div class="wrap row" style="position: relative; gap: 40px clamp(32px,5vw,72px); align-items: center; padding-top: clamp(80px,10vw,136px); padding-bottom: clamp(80px,10vw,136px)">
 <div class="mc" style="flex: 1 1 380px; display: flex; flex-direction: column; gap: 22px">
@@ -159,7 +159,7 @@
 </section>
 
 <section id="advogada" style="position: relative; overflow: hidden; background: #F4F2ED">
-<div class="bg hide-m" aria-hidden="true" style="left: 54%"><img class="plx" src="/assets/img/formacao.webp" alt="" width="644" height="800" loading="lazy"></div>
+<div class="bg hide-m" aria-hidden="true" style="left: 54%"><img class="plx" src="/assets/img/advogada.webp" srcset="/assets/img/advogada-m.webp 1200w, /assets/img/advogada.webp 2400w" sizes="50vw" alt="" width="2400" height="1349" loading="lazy"></div>
 <div aria-hidden="true" class="hide-m" style="position: absolute; inset: 0; background: linear-gradient(90deg, #F4F2ED 50%, rgba(244,242,237,0.55) 66%, rgba(244,242,237,0) 100%)"></div>
 <div class="wrap" style="position: relative; padding-top: clamp(72px,9vw,120px); padding-bottom: clamp(72px,9vw,120px)">
 <div class="mc" style="max-width: 640px; display: flex; flex-direction: column; gap: 22px">
@@ -179,8 +179,8 @@
 </section>
 
 <section id="atendimento" style="position: relative; color: #EEEBE4; overflow: hidden; background: #0E1215">
-<div class="bg" aria-hidden="true"><img class="plx" src="/assets/img/sp.webp" alt="" width="1024" height="579" loading="lazy" style="opacity: 0.6"></div>
-<div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(14,18,21,0.15) 0%, rgba(14,18,21,0.88) 100%)"></div>
+<div class="bg" aria-hidden="true"><img class="plx" src="/assets/img/sp.webp" srcset="/assets/img/sp-m.webp 1200w, /assets/img/sp.webp 2000w" sizes="100vw" alt="" width="2000" height="1329" loading="lazy" style="opacity: 0.9"></div>
+<div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(14,18,21,0.25) 0%, rgba(14,18,21,0.55) 45%, rgba(14,18,21,0.92) 100%)"></div>
 <div class="wrap mc" style="position: relative; padding-top: clamp(140px,16vw,240px); padding-bottom: clamp(56px,7vw,88px); display: flex; flex-direction: column; gap: 22px">
 <p class="eb rv" style="color: #8FB3C2">Atendimento</p>
 <h2 class="rv" style="margin: 0; max-width: 760px; font-family: 'Inter Tight', sans-serif; font-weight: 500; font-size: clamp(36px,4.6vw,64px); line-height: 1.02; letter-spacing: -0.035em">Base em São Paulo. <span class="it">Olhar internacional.</span></h2>
