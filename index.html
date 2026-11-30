@@ -33,7 +33,7 @@
 @media (max-width:900px){.navl{display:none!important}.mm{display:block}.hdr-cta{display:none!important}}
 @media (max-width:760px){.mc{text-align:center!important;align-items:center!important;justify-content:center!important}.mc p,.mc h1,.mc h2{margin-inline:auto!important}.hide-m{display:none!important}.hdr-logo{height:34px!important}.steps{width:fit-content;max-width:100%;margin-inline:auto;align-items:flex-start!important}}
 .faq summary{list-style:none;cursor:pointer}.faq summary::-webkit-details-marker{display:none}.faq .pl{transition:transform .3s,background .3s}.faq[open] .pl{transform:rotate(45deg);background:#0E1215;color:#EEEBE4!important;border-color:#0E1215!important}.faq summary:hover .pl{border-color:#2E5B6E}@media (max-width:760px){.faq summary{text-align:left}.faq p{text-align:left;padding-right:0!important}}
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@keyframes dash{to{stroke-dashoffset:-160}}@keyframes ringp{0%{transform:scale(.4);opacity:.7}100%{transform:scale(2.2);opacity:0}}.trav{stroke-dasharray:5 9;animation:dash 6s linear infinite}.ring{transform-box:fill-box;transform-origin:center;animation:ringp 2.6s ease-out infinite}@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 .fld-err{display:none;font-size:13px;color:#B42318}.fld.bad .fld-err{display:block}.fld.bad input{border-color:#B42318}.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}button[disabled]{opacity:.7;cursor:progress}:focus-visible{outline:2px solid #8FB3C2;outline-offset:3px}html{scroll-behavior:smooth}section[id]{scroll-margin-top:78px}.js-plx .plx{animation:none!important}</style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"LegalService","name":"Vanessa Souza Advocacia","description":"Advocacia especializada em Direito Digital e Tecnologia.","areaServed":"São Paulo","image":"/assets/img/og.jpg"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "A Vanessa Souza Advocacia atende pessoas e empresas?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. O escritório atende pessoas em problemas que acontecem no ambiente digital e empresas que operam com tecnologia, como startups, SaaS, marketplaces, e-commerces, agências e fintechs."}}, {"@type": "Question", "name": "Sofri perseguição ou exposição na internet. O que fazer primeiro?", "acceptedAnswer": {"@type": "Answer", "text": "Não apague mensagens, perfis ou publicações. Guarde prints com data, horário e link de cada conteúdo. Se houver risco à sua integridade, acione a polícia pelo 190. Depois, busque orientação jurídica para avaliar as medidas cabíveis."}}, {"@type": "Question", "name": "Minha conta foi invadida ou bloqueada. É possível recuperar?", "acceptedAnswer": {"@type": "Answer", "text": "Depende da plataforma e das circunstâncias de cada caso. O escritório analisa a situação e indica as medidas jurídicas possíveis, sem garantia de resultado."}}, {"@type": "Question", "name": "Caí em um golpe pelo Pix. Ainda dá para fazer algo?", "acceptedAnswer": {"@type": "Answer", "text": "Agir rápido faz diferença. Avise o seu banco imediatamente, peça a abertura do Mecanismo Especial de Devolução (MED) e registre boletim de ocorrência. A análise jurídica avalia a responsabilidade das instituições envolvidas."}}, {"@type": "Question", "name": "Minha empresa precisa se adequar à LGPD?", "acceptedAnswer": {"@type": "Answer", "text": "Em regra, sim: a LGPD se aplica a quem trata dados pessoais de clientes, usuários ou colaboradores. O nível de adequação depende do porte e das operações de cada empresa."}}, {"@type": "Question", "name": "O atendimento é sigiloso?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. O sigilo profissional é um dever da advocacia, previsto no Estatuto da Advocacia e da OAB, e vale desde o primeiro contato."}}, {"@type": "Question", "name": "Quais regiões o escritório atende?", "acceptedAnswer": {"@type": "Answer", "text": "O atendimento é voltado a pessoas e empresas da Grande São Paulo e do interior paulista."}}, {"@type": "Question", "name": "Como funciona o primeiro contato?", "acceptedAnswer": {"@type": "Answer", "text": "Você deixa nome e WhatsApp no formulário. O escritório retorna pelo WhatsApp para entender a situação e agendar uma consulta."}}]}</script>
@@ -159,8 +159,8 @@
 </section>
 
 <section id="advogada" style="position: relative; background: #F4F2ED">
-<div class="wrap" style="position: relative; padding-top: clamp(72px,9vw,120px); padding-bottom: clamp(72px,9vw,120px)">
-<div class="mc" style="max-width: 640px; display: flex; flex-direction: column; gap: 22px">
+<div class="wrap row" style="position: relative; align-items: center; gap: 48px clamp(32px,6vw,88px); padding-top: clamp(72px,9vw,120px); padding-bottom: clamp(72px,9vw,120px)">
+<div class="mc" style="flex: 999 1 520px; max-width: 640px; min-width: 0; display: flex; flex-direction: column; gap: 22px">
 <p class="eb rv" style="color: #2E5B6E">A advogada</p>
 <h2 class="rv" style="margin: 0; font-family: 'Inter Tight', sans-serif; font-weight: 500; font-size: clamp(34px,4vw,54px); line-height: 1.04; letter-spacing: -0.035em">Dra. Vanessa Souza. <span class="it" style="color: #2E5B6E">Formação internacional.</span></h2>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px">
@@ -172,6 +172,40 @@
 <span style="padding: 9px 15px; background: #0E1215; color: #EEEBE4; border-radius: 999px; font-size: 13px">Atuação reconhecida em cyberstalking</span>
 </div>
 <div class="row mc rv" style="gap: 14px 36px; align-items: center; padding-top: 18px; border-top: 1px solid #D6D3CA"><span style="font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: #5E646B">Na imprensa</span><span class="row mc" style="gap: 10px 32px; font-family: 'Inter Tight', sans-serif; font-weight: 600; font-size: 24px; color: #5E646B"><span>CNN</span><span>Reuters</span><span>BBC</span></span></div>
+</div>
+<div class="rv" style="flex: 1 1 340px; max-width: 500px; margin-inline: auto">
+<svg role="img" aria-label="Ilustração de um globo ligando São Paulo, Londres e São Francisco" viewBox="0 0 520 520" style="width: 100%; height: auto; display: block; overflow: visible">
+<g fill="none" stroke="#D6D3CA" stroke-width="1">
+<circle cx="260" cy="260" r="200"></circle>
+<ellipse cx="260" cy="260" rx="140" ry="200"></ellipse>
+<ellipse cx="260" cy="260" rx="70" ry="200"></ellipse>
+<path d="M260 60v400"></path>
+<ellipse cx="260" cy="260" rx="200" ry="70"></ellipse>
+<path d="M60 260h400"></path>
+<path d="M88 160h344M88 360h344"></path>
+</g>
+<g fill="none" stroke="#2E5B6E" stroke-width="1.6" stroke-linecap="round">
+<path class="trav" d="M330 372 Q 360 230 312 150"></path>
+<path class="trav" d="M330 372 Q 170 330 150 196" style="animation-delay: -3s"></path>
+<path class="trav" d="M150 196 Q 230 110 312 150" style="animation-delay: -6s"></path>
+</g>
+<circle class="ring" cx="330" cy="372" r="16" fill="#8FB3C2" opacity="0.5"></circle>
+<circle cx="330" cy="372" r="7" fill="#0E1215"></circle>
+<circle class="ring" cx="312" cy="150" r="12" fill="#8FB3C2" opacity="0.45" style="animation-delay: .8s"></circle>
+<circle cx="312" cy="150" r="5.5" fill="#2E5B6E"></circle>
+<circle class="ring" cx="150" cy="196" r="12" fill="#8FB3C2" opacity="0.45" style="animation-delay: 1.6s"></circle>
+<circle cx="150" cy="196" r="5.5" fill="#2E5B6E"></circle>
+<g font-family="Inter, sans-serif" font-size="14">
+<text x="348" y="378" fill="#0E1215" font-weight="600">São Paulo</text>
+<text x="326" y="146" fill="#4A4F56">Londres</text>
+<text x="134" y="180" fill="#4A4F56" text-anchor="end">São Francisco</text>
+</g>
+<g font-family="Inter, sans-serif" font-size="11" letter-spacing="1.5" fill="#8A9097">
+<text x="348" y="396">BRASIL</text>
+<text x="326" y="164">LL.M. · QUEEN MARY</text>
+<text x="134" y="214" text-anchor="end">USF · DADOS</text>
+</g>
+</svg>
 </div>
 </div>
 </section>
