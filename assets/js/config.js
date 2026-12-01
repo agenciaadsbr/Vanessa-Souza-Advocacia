@@ -8,6 +8,8 @@
  */
 window.LP_CONFIG = {
   SITE: 'vanessa-souza',
+  // Landing pages de serviço (cada uma grava com o próprio "site" e aparece no painel)
+  EXTRA_SITES: ['vanessa-souza-golpes'],
 
   SUPABASE_URL: 'https://qxhnjzyhtllmtdrcyygi.supabase.co',
   SUPABASE_ANON_KEY: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InF4aG5qenlodGxsbXRkcmN5eWdpIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODIyMzczNjgsImV4cCI6MjA5NzgxMzM2OH0.DWf4I_x9F--H7ZZHUt_n4V3B__Nlsf1jNZdUV0vNBLU',

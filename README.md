@@ -6,6 +6,7 @@ Site estático (HTML/CSS/JS puro, sem build) publicado na Vercel. Mesmo padrão 
 |---|---|---|
 | `/` | `index.html` | Home institucional. Registra 1 visita por carregamento e salva o lead do formulário (nome + WhatsApp) |
 | `/redirect` | `redirect.html` | Página de obrigado. Dispara o evento `Lead` do Pixel (se configurado) e abre o WhatsApp após 4 s |
+| `/golpes-online` | `golpes-online.html` | LP de Golpes online (Google/Meta). Grava visitas e leads com `site = vanessa-souza-golpes` e `servico = Golpes online` |
 | `/dashboard` | `dashboard.html` | Painel de leads com login (Supabase Auth + RLS) |
 
 ## Configuração — edite só `assets/js/config.js`

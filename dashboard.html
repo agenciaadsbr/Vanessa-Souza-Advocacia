@@ -179,7 +179,7 @@ td.muted{color:var(--tx-2)}
 <script>
 (function () {
   var C = window.LP_CONFIG;
-  var SITES = [C.SITE];
+  var SITES = [C.SITE].concat(C.EXTRA_SITES || []);
   var TZ = 'America/Sao_Paulo';
   var sb = window.supabase.createClient(C.SUPABASE_URL, C.SUPABASE_ANON_KEY, { auth: { persistSession: true, autoRefreshToken: true } });
 

@@ -60,18 +60,15 @@
     trackVisit: function () {
       // 1 registro por carregamento da página (mesmo padrão das demais LPs ADS BR)
       insert('lp_visits', {
-        site: C.SITE,
+        site: window.LP_SITE || C.SITE,
         path: location.pathname + location.search,
         referrer: document.referrer || null
       }).catch(function () {});
     },
     saveLead: function (nome, whatsapp) {
-      return insert('lp_leads', {
-        site: C.SITE,
-        nome: nome,
-        whatsapp: whatsapp,
-        origem: window.LP.origem()
-      });
+      var row = { site: window.LP_SITE || C.SITE, nome: nome, whatsapp: whatsapp, origem: window.LP.origem() };
+      if (window.LP_SERVICO) row.servico = window.LP_SERVICO;
+      return insert('lp_leads', row);
     },
     pixel: function (ev) { if (window.fbq) window.fbq('track', ev); },
     store: store,
