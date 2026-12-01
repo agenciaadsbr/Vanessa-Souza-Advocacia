@@ -21,6 +21,7 @@ window.LP_CONFIG = {
 
   // Mensagem enviada quando o lead abre o WhatsApp pela página /redirect
   WHATSAPP_MESSAGE: 'Olá! Me chamo {nome} e vim pelo site da Vanessa Souza Advocacia. Gostaria de atendimento.',
+  WHATSAPP_MESSAGE_GOLPES: 'Olá! Me chamo {nome} e vim pela página de golpes online. Gostaria de orientação sobre o meu caso.',
 
   // ID do Pixel do Meta (deixe vazio para desativar). Ex.: '123456789012345'
   META_PIXEL_ID: '',

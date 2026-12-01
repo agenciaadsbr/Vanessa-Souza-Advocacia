@@ -125,7 +125,7 @@
       window.LP.store('lp_lead_id', newLeadId());
       window.dataLayer = window.dataLayer || [];
       window.dataLayer.push({ event: 'lead_submit' });
-      location.href = '/redirect';
+      location.href = window.LP_REDIRECT || '/redirect';
     }).catch(function () {
       if (timedOut) return;
       clearTimeout(timer);
