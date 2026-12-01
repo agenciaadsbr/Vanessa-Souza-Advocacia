@@ -9,7 +9,7 @@
 window.LP_CONFIG = {
   SITE: 'vanessa-souza',
   // Landing pages de serviço (cada uma grava com o próprio "site" e aparece no painel)
-  EXTRA_SITES: ['vanessa-souza-golpes', 'vanessa-souza-contas'],
+  EXTRA_SITES: ['vanessa-souza-golpes', 'vanessa-souza-contas', 'vanessa-souza-empresas'],
 
   SUPABASE_URL: 'https://qxhnjzyhtllmtdrcyygi.supabase.co',
   SUPABASE_ANON_KEY: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InF4aG5qenlodGxsbXRkcmN5eWdpIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODIyMzczNjgsImV4cCI6MjA5NzgxMzM2OH0.DWf4I_x9F--H7ZZHUt_n4V3B__Nlsf1jNZdUV0vNBLU',
@@ -23,6 +23,7 @@ window.LP_CONFIG = {
   WHATSAPP_MESSAGE: 'Olá! Me chamo {nome} e vim pelo site da Vanessa Souza Advocacia. Gostaria de atendimento.',
   WHATSAPP_MESSAGE_GOLPES: 'Olá! Me chamo {nome} e vim pela página de golpes online. Gostaria de orientação sobre o meu caso.',
   WHATSAPP_MESSAGE_CONTAS: 'Olá! Me chamo {nome} e vim pela página de recuperação de contas. Preciso de análise do meu caso.',
+  WHATSAPP_MESSAGE_EMPRESAS: 'Olá! Me chamo {nome} e vim pela página de Direito Digital para empresas. Gostaria de conversar sobre a minha empresa.',
 
   // ID do Pixel do Meta (deixe vazio para desativar). Ex.: '123456789012345'
   META_PIXEL_ID: '',

@@ -10,6 +10,8 @@ Site estático (HTML/CSS/JS puro, sem build) publicado na Vercel. Mesmo padrão 
 - `/golpes-obrigado`: página de obrigado (redirect) da LP de golpes
 - `/recuperacao-de-contas`: LP de recuperação de contas (leads como `vanessa-souza-contas`)
 - `/contas-obrigado`: página de obrigado (redirect) da LP de contas
+- `/direito-digital-empresas`: LP para empresas (leads como `vanessa-souza-empresas`)
+- `/empresas-obrigado`: página de obrigado (redirect) da LP de empresas
 | `/dashboard` | `dashboard.html` | Painel de leads com login (Supabase Auth + RLS) |
 
 ## Configuração — edite só `assets/js/config.js`
