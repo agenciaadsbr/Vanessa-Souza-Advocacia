@@ -30,3 +30,5 @@ Site estático (HTML/CSS/JS puro, sem build) publicado na Vercel. Mesmo padrão 
 `assets/img/*.webp` são fotos reais de banco de imagens (Freepik/Magnific, licença do plano da ADS BR); nenhuma representa a Dra. Vanessa. Versões `-m.webp` (1200 px) são servidas no celular via `srcset`. Logo: versão vetorizada com "ADVOCACIA" (pendente de aprovação da cliente).
 
 Conteúdo em conformidade com o Provimento 205/2021 da OAB: sem promessa de resultado, sem depoimentos e sem casos concretos.
+- `/tributacao-em-tecnologia`: LP de diagnóstico jurídico e tributário (leads como `vanessa-souza-tributacao`); obrigado em `/tributacao-obrigado`
+- `/cyberstalking`: LP de cyberstalking (leads como `vanessa-souza-cyberstalking`); obrigado em `/cyberstalking-obrigado`
