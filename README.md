@@ -32,3 +32,4 @@ Site estático (HTML/CSS/JS puro, sem build) publicado na Vercel. Mesmo padrão 
 Conteúdo em conformidade com o Provimento 205/2021 da OAB: sem promessa de resultado, sem depoimentos e sem casos concretos.
 - `/tributacao-em-tecnologia`: LP de diagnóstico jurídico e tributário (leads como `vanessa-souza-tributacao`); obrigado em `/tributacao-obrigado`
 - `/cyberstalking`: LP de cyberstalking (leads como `vanessa-souza-cyberstalking`); obrigado em `/cyberstalking-obrigado`
+- `/crimes-financeiros`: LP de crimes financeiros (leads como `vanessa-souza-financeiros`); obrigado em `/crimes-financeiros-obrigado`
