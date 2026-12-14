@@ -17,7 +17,7 @@ window.LP_CONFIG = {
   // WhatsApp do escritório: só dígitos, com 55 + DDD. Ex.: '5511999998888'
   // PENDENTE: a cliente ainda vai enviar o número. Enquanto estiver vazio,
   // a /redirect mostra a confirmação sem abrir o WhatsApp.
-  WHATSAPP_NUMBER: '',
+  WHATSAPP_NUMBER: '447723400421',
 
   // Mensagem enviada quando o lead abre o WhatsApp pela página /redirect
   WHATSAPP_MESSAGE: 'Olá! Me chamo {nome} e vim pelo site da Vanessa Souza Advocacia. Gostaria de atendimento.',
