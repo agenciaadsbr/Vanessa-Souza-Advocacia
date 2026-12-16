@@ -207,6 +207,17 @@ button[disabled]{opacity:.7;cursor:progress}
 .rel{display:flex;flex-direction:column;gap:12px;color:var(--muted);padding-right:24px}
 @media (max-width:860px){.argrid{grid-template-columns:1fr}.erow{grid-template-columns:40px 1fr}.erow .s{grid-column:2}}
 @media (max-width:760px){.ar{align-items:center;text-align:center}}
+
+.press{border-bottom:1px solid var(--rule);padding:26px 0}
+.press .w{display:flex;align-items:center;gap:20px 40px;flex-wrap:wrap}
+.press .pl{display:flex;flex-wrap:wrap;gap:10px 26px;flex:1;justify-content:space-between}
+.press .pl span{font-family:'Cormorant Garamond',Georgia,serif;font-size:19px;color:#9A958D;white-space:nowrap}
+.flow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;counter-reset:f}
+.flow>div{position:relative;display:flex;flex-direction:column;gap:8px;padding-right:24px}
+.flow>div:not(:last-child)::after{content:"";position:absolute;top:22px;left:60px;right:12px;height:1px;background:#CFCAC2}
+.flow .sn{width:44px;height:44px;border-radius:50%;border:1px solid #1C1C1B;display:flex;align-items:center;justify-content:center;font-family:'Cormorant Garamond',Georgia,serif;font-size:20px;background:#F2EFE9;position:relative;z-index:1;margin-bottom:8px}
+.flow p{color:var(--muted);font-size:16px}
+@media (max-width:760px){.press .w{flex-direction:column;text-align:center}.press .pl{justify-content:center;gap:8px 22px}.press .pl span{font-size:18px}.flow{grid-template-columns:1fr;gap:28px}.flow>div{align-items:center;text-align:center;padding-right:0}.flow>div::after{display:none}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Minha conta foi bloqueada por suspeita de lavagem de dinheiro. O que fazer?", "acceptedAnswer": {"@type": "Answer", "text": "Reúna as comunicações do banco, os extratos e os documentos que mostram a origem dos valores. A análise jurídica avalia o fundamento do bloqueio e as medidas para questioná-lo."}}, {"@type": "Question", "name": "Atendem fintechs e empresas de criptoativos?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. A atuação inclui políticas de prevenção à lavagem de dinheiro, diligência sobre clientes e contrapartes, monitoramento e resposta a solicitações de autoridades."}}, {"@type": "Question", "name": "Fui chamado para depor em uma investigação. Preciso de advogado?", "acceptedAnswer": {"@type": "Answer", "text": "É recomendável ter orientação jurídica antes de prestar qualquer declaração, para entender o contexto da investigação e os seus direitos."}}, {"@type": "Question", "name": "Dá para recuperar valores enviados para o exterior?", "acceptedAnswer": {"@type": "Answer", "text": "Depende do caso. Podem ser avaliadas a cooperação jurídica internacional e medidas no país onde os ativos estão. Não há como garantir resultado."}}, {"@type": "Question", "name": "O atendimento é sigiloso?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. O atendimento é protegido pelo sigilo profissional desde o primeiro contato."}}, {"@type": "Question", "name": "O escritório atua fora do Brasil?", "acceptedAnswer": {"@type": "Answer", "text": "O atendimento é online em todo o Brasil. Em casos com elementos no exterior, há atuação e apoio operacional no Reino Unido e nos Estados Unidos."}}]}</script>

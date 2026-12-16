@@ -211,6 +211,17 @@ button[disabled]{opacity:.7;cursor:progress}
 .rel{display:flex;flex-direction:column;gap:12px;color:var(--muted);padding-right:24px}
 @media (max-width:860px){.argrid{grid-template-columns:1fr}.erow{grid-template-columns:40px 1fr}.erow .s{grid-column:2}}
 @media (max-width:760px){.ar{align-items:center;text-align:center}}
+
+.press{border-bottom:1px solid var(--rule);padding:26px 0}
+.press .w{display:flex;align-items:center;gap:20px 40px;flex-wrap:wrap}
+.press .pl{display:flex;flex-wrap:wrap;gap:10px 26px;flex:1;justify-content:space-between}
+.press .pl span{font-family:'Cormorant Garamond',Georgia,serif;font-size:19px;color:#9A958D;white-space:nowrap}
+.flow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;counter-reset:f}
+.flow>div{position:relative;display:flex;flex-direction:column;gap:8px;padding-right:24px}
+.flow>div:not(:last-child)::after{content:"";position:absolute;top:22px;left:60px;right:12px;height:1px;background:#CFCAC2}
+.flow .sn{width:44px;height:44px;border-radius:50%;border:1px solid #1C1C1B;display:flex;align-items:center;justify-content:center;font-family:'Cormorant Garamond',Georgia,serif;font-size:20px;background:#F2EFE9;position:relative;z-index:1;margin-bottom:8px}
+.flow p{color:var(--muted);font-size:16px}
+@media (max-width:760px){.press .w{flex-direction:column;text-align:center}.press .pl{justify-content:center;gap:8px 22px}.press .pl span{font-size:18px}.flow{grid-template-columns:1fr;gap:28px}.flow>div{align-items:center;text-align:center;padding-right:0}.flow>div::after{display:none}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 <script>window.LP_SITE='vanessa-souza-tributacao';</script>
