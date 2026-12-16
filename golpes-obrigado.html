@@ -123,6 +123,50 @@ button[disabled]{opacity:.7;cursor:progress}
  .ct div{align-items:center;text-align:center}
  .idx h3{text-align:center}
 }
+
+.blk.st{background:#F2EFE9}
+.blk.dk,.ft.dk{background:#1C1C1B;color:#F2EFE9}
+.dk .lab{color:#A39D94}
+.dk .p,.dk .cols p,.dk .steps p,.dk .rows p{color:#C8C3BB}
+.dk .rule{background:#F2EFE9}
+.dk .dash li{color:#F2EFE9}.dk .dash li::before{color:#8E897F}
+.dk a.more{color:#F2EFE9}
+.dk .lead,.dk h2,.dk h3{color:#F2EFE9}
+.fgrid .ct{grid-template-columns:1fr;gap:14px;margin-top:6px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px clamp(40px,6vw,80px);align-items:start}
+.panel{background:#fff;padding:clamp(24px,3vw,36px);display:flex;flex-direction:column;gap:14px}
+.panel .biglist li:last-child{border-bottom:0}
+@media (max-width:860px){.two{grid-template-columns:1fr}}
+.hd2{max-width:720px;display:flex;flex-direction:column;gap:14px;margin-bottom:clamp(32px,4vw,48px)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:36px 44px}
+.cols>div{border-top:1px solid #1C1C1B;padding-top:20px;display:flex;flex-direction:column;gap:8px}
+.cols .n,.steps .n{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-size:22px;color:var(--soft)}
+.cols p{color:var(--muted);font-size:16px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:32px 36px}
+.steps>div{position:relative;border-top:1px solid rgba(242,239,233,.28);padding-top:26px;display:flex;flex-direction:column;gap:8px}
+.steps>div::before{content:"";position:absolute;top:-4px;left:0;width:7px;height:7px;border-radius:50%;background:#F2EFE9}
+.steps p{font-size:16px}
+.split{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40px clamp(40px,7vw,96px);align-items:start}
+.split .l{display:flex;flex-direction:column;gap:16px;position:sticky;top:110px}
+.biglist{list-style:none;margin:0;padding:0;border-top:1px solid var(--rule)}
+.biglist li{display:grid;grid-template-columns:44px 1fr;gap:8px;padding:20px 0;border-bottom:1px solid var(--rule);font-size:17px}
+.biglist li span{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-size:20px;color:var(--soft);line-height:1.4}
+.dk .biglist,.dk .biglist li{border-color:rgba(242,239,233,.16)}
+.ctr{max-width:820px;margin:0 auto;text-align:center;display:flex;flex-direction:column;align-items:center;gap:18px}
+.ctr .quote{font-size:clamp(28px,3.2vw,40px)}
+.ctr .cred{font-size:15px;color:var(--muted);max-width:680px}
+.lead{font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(22px,2.2vw,26px);line-height:1.45;color:var(--ink)}
+.fgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px clamp(40px,7vw,96px);align-items:center}
+.fgrid .l{display:flex;flex-direction:column;gap:16px}
+.card{background:#fff;color:var(--ink);padding:clamp(24px,3.5vw,40px)}
+.band{padding:clamp(48px,6vw,72px) 0}
+@media (max-width:860px){.split,.fgrid{grid-template-columns:1fr}.split .l{position:static}}
+@media (max-width:760px){
+ .hd2,.split .l,.fgrid .l{align-items:center;text-align:center;margin-left:auto;margin-right:auto}
+ .cols>div,.steps>div{align-items:center;text-align:center}
+ .steps>div::before{left:50%;margin-left:-3px}
+ .lead{text-align:center}
+}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 <script>window.LP_SITE='vanessa-souza-golpes';</script>
